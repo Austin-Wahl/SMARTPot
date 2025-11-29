@@ -14,7 +14,7 @@ https://github.com/Austin-Wahl/SMARTPot-Device ​
 
 # CAD Models
 
-CAD models can be found in this repository.
+CAD models can be found in this repository under /models
 
 # Photos - Mobile App
 
